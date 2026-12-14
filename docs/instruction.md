@@ -23,3 +23,14 @@ docker run -v mssql_data:/var/opt/mssql \
   --name legacy-mssql \
   -d mcr.microsoft.com/mssql/server:2022-latest
 
+
+ctrl +N 
+SQL
+Select count(*) as total_rows FROM dbo.tbl_SC_FLEET_HIST_RAW ;
+
+# intruction for ec2 instanc > data base
+INtact type > c7i-fklex.large
+storage 30 gb
+ubunutu linux
+security group > attach the security group while creating ec2 instance 
+
