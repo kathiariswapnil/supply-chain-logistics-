@@ -34,3 +34,7 @@ storage 30 gb
 ubunutu linux
 security group > attach the security group while creating ec2 instance 
 
+
+user can ask 2 question 
+I'm a new dispatcher on the night shift. Can you quickly explain the difference between a Tier 1 and Tier 2 escalation?
+I'm a new dispatcher on the night shift. Can you quickly explain the difference between a Tier 1 and Tier 2 escalation?

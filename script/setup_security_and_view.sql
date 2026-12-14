@@ -34,3 +34,15 @@ DENY INSERT, UPDATE, DELETE, ALTER ON SCHEMA::dbo TO USR_FDE_RO;
 GO
 
 -- # About line 33 :
+
+-- 5. Audit log: the agent can add rows, but not read, change or delete them
+CREATE TABLE FDE_VIEWS.AgentAuditLog (
+    LogID INT IDENTITY(1,1) PRIMARY KEY,
+    [Timestamp] DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME(),
+    SessionID NVARCHAR(64) NOT NULL,
+    NodeExecuted NVARCHAR(64) NOT NULL,
+    ToolName NVARCHAR(128) NOT NULL,
+    Content NVARCHAR(MAX) NULL
+);
+GRANT INSERT ON FDE_VIEWS.AgentAuditLog TO USR_FDE_RO;
+GO
